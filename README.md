@@ -3,7 +3,7 @@
 > 非寿险费率厘定方向的完整研究交付：从进阶研究到 MVP 产品化，再到最终研究报告与配套图表，并附可运行 MVP 与原型代码。
 
 **在线阅读**：[GitHub](https://github.com/johboby/glm-rate-pricing-research) ｜ [Gitee](https://gitee.com/deepcy/glm-rate-pricing-research) ｜ [GitCode](https://gitcode.com/a313136031/glm-rate-pricing-research)
-**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/glm-rate-pricing-research/wiki)
+**详细文档**：[docs/index.md](docs/index.md)
 
 ## 项目简介
 
