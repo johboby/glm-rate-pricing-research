@@ -1,0 +1,7 @@
+run_id=selftest_run
+converged=True
+iter={'freq': 5, 'sev': 5, 'tweedie': 5}
+engine=numpy_irls
+split={'seed': 42, 'test_size': 0.3, 'kind': 'random_row', 'n_train': 8356, 'n_test': 3644}
+WARN: 疑似后验（经验评级）字段：ncd_level；这些字段不得作为先验定价协变量混入候选因子。
+WARN: 本数据无时间字段，无法做时间验证；若用于申报论证，请补充按事故年/承保年的数据。

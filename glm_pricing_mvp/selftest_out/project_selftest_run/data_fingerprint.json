@@ -1,0 +1,32 @@
+{
+  "n_raw": 12000,
+  "n_kept": 12000,
+  "n_cols": 11,
+  "columns": [
+    "policy_id",
+    "exposure",
+    "region",
+    "vehicle",
+    "age_band",
+    "claim_count",
+    "total_loss",
+    "ncd_level",
+    "true_freq",
+    "true_sev",
+    "true_pure_premium"
+  ],
+  "raw_sha256": "a9265a0bcf5e34b1",
+  "kept_sha256": "a9265a0bcf5e34b1",
+  "exposure_raw": 6603.8567,
+  "exposure_kept": 6603.8567,
+  "loss_raw": 7585531.114,
+  "loss_kept": 7585531.114,
+  "rows_conserved": true,
+  "exposure_conserved": true,
+  "zero_claim_share": 0.9206666666666666,
+  "observed_pure_premium": 1148.651679221211,
+  "has_date_field": false,
+  "posterior_hint_columns": [
+    "ncd_level"
+  ]
+}

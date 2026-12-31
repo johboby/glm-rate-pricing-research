@@ -1,0 +1,27 @@
+编号,类别,验收项,结果,说明
+T4,能跑通,契约校验通过且无异常栈,PASS,
+C12,口径正确,过滤台账守恒,PASS,n=12000
+C13,口径正确,无日期字段时提示无法时间验证,PASS,
+C14,口径正确,后验字段给出警告,PASS,命中=['ncd_level']
+T4,能跑通,负 exposure 被滤除且给出具体信号,PASS,
+T4,能跑通,缺列硬失败且不抛栈,PASS,
+C4,口径正确,三合法预设通过、非法组合被禁用,PASS,offset 与权重重复计入暴露：对 N/e 再用 log(e) offset 会二次缩放。
+C5,口径正确,基准水平由调用方显式给定,PASS,
+T2,能跑通,三族 GLM 均收敛,PASS,"iter={'freq': 5, 'sev': 5, 'tweedie': 5}"
+C7,口径正确,标定比偏离有告警且模型无系统偏差,PASS,标定=1.2125 告警=True 预测/真实纯保费均值偏差=0.0026
+C8,口径正确,lift 单调性（允许统计波动）,PASS,top=1.809 bottom=0.565 reversals=3
+C6,口径正确,费率表重建预测一致,PASS,1.51e-15
+C10,口径正确,跨 p deviance 标记为不可比,PASS,
+C2,口径正确,Poisson offset 语义 μ=e·exp(η),PASS,
+C2,口径正确,去掉 offset 后系数变化符合理论,PASS,Δ截距=-0.612
+C3,口径正确,Gamma 仅 N>0 且以 claim_count 加权,PASS,
+C5,口径正确,rebase 后每单保费不变,PASS,2.63e-16
+C9,口径正确,p 网格与系数可复现,PASS,
+R1,可复现,同 config+同数据两次运行系数一致,PASS,
+C1,口径正确,与 sklearn 同口径系数对照,PASS,Poisson=1.37e-07 Gamma=8.16e-07 Tweedie=4.87e-06
+C11,口径正确,构造异方差数据触发 phi 诊断、正常数据不误报,PASS,het_rho=0.70 ratio=2.30
+T3,能跑通,导出产物齐全,PASS,
+R2,可复现,快照哈希清单校验,PASS,全部文件哈希一致
+R3,可复现,报告头部嵌入 config 短哈希,PASS,
+T5,能跑通,快照一次重跑成功,PASS,
+T3,能跑通,ZIP 可生成,PASS,201952 bytes

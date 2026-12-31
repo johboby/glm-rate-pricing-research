@@ -1,0 +1,26 @@
+{
+  "cat_cols": [
+    "region",
+    "vehicle",
+    "age_band"
+  ],
+  "base_levels": {
+    "region": "A",
+    "vehicle": "sedan",
+    "age_band": "25-34"
+  },
+  "p": 1.5,
+  "seed": 42,
+  "test_size": 0.3,
+  "p_grid": [
+    1.1,
+    1.3,
+    1.5,
+    1.7,
+    1.9
+  ],
+  "engine": "numpy_irls",
+  "split": "random_row",
+  "_run_id": "selftest_run",
+  "_disclaimer": "本工具为本地运行的 GLM 费率分析工作台，不是费率执行系统，不做合规判定，也不生成可直接提交的申报材料。"
+}

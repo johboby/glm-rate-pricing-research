@@ -1,0 +1,2 @@
+rule,rows_dropped,exposure_dropped,loss_dropped,suggested_action
+保留（建模样本）,12000,6603.856722832292,7585531.114017596,—
